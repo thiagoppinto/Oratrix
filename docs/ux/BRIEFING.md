@@ -10,7 +10,9 @@ Site: https://pro1.oratrixchat.com.br/ · Primeira rodada: 28/12/2026
 5. Não há conta de demonstração. **Simular a fila cheia no protótipo.**
 6. Base das melhorias: PrumoHub (Conversas, cockpit Hoje, menu com mapa, arraste).
 
-Em aberto: quem controla o código do Oratrix (equipe própria ou fornecedor).
+7. O código do Oratrix é de um **fornecedor**. A entrega final é o protótipo mais uma especificação para ele, não código.
+
+Em aberto: o que o fornecedor aceita mudar, e o que já dá para ajustar pelas configurações.
 
 ## O que já existe
 Artefato "Oratrix · Auditoria e protótipo": https://claude.ai/artifact/H5nw9dipov8n9FhVoCD3rw
