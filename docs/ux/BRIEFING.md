@@ -12,7 +12,11 @@ Site: https://pro1.oratrixchat.com.br/ · Primeira rodada: 28/12/2026
 
 7. O código do Oratrix é de um **fornecedor**. A entrega final é o protótipo mais uma especificação para ele, não código.
 
-Em aberto: o que o fornecedor aceita mudar, e o que já dá para ajustar pelas configurações.
+8. O contrato inclui correção de **defeitos e de acessibilidade**. Separar DEFEITO (entra na correção) de MELHORIA (a combinar).
+9. O sistema é o **mesmo para vários clientes**. Correção vale para todos; menu, Hoje, Conversas e Mapa entram como opção por cliente, desligada por padrão.
+10. Oratrix e PrumoHub são **sistemas independentes**. Sem integração, API ou telas de um dentro do outro. O PrumoHub é só referência de desenho.
+
+A auditoria para o fornecedor fica em documento separado; o protótipo cuida das melhorias.
 
 ## O que já existe
 Artefato "Oratrix · Auditoria e protótipo": https://claude.ai/artifact/H5nw9dipov8n9FhVoCD3rw
