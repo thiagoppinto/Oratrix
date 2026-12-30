@@ -1,0 +1,5 @@
+{
+  "name": "oratrix-testes-ux",
+  "private": true,
+  "dependencies": { "axe-core": "4.14.1" }
+}

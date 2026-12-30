@@ -1,0 +1,5 @@
+const {open,axe,B}=require('./base');const P=['/login','/signup','/reset/request','/masterkey'];const w=+process.argv[2],dark=process.argv[3]=='dark';
+(async()=>{const {b,p}=await open({viewport:{width:w,height:w<500?844:800}});for(const u of P){await p.goto(B+u);await p.waitForTimeout(2500);
+if(dark){await p.evaluate(()=>{const x=[...document.querySelectorAll('button')].find(e=>/tema/i.test(e.getAttribute('aria-label')||e.title||e.innerText));x&&x.click()});await p.waitForTimeout(700);const mi=p.getByRole('menuitem',{name:/escuro/i});if(await mi.count())await mi.first().click();await p.waitForTimeout(500);await p.screenshot({path:__dirname+'/saida-dark'+u.replace(/\//g,'_')+'.png'})}
+const r=await axe(p);console.log('##',w,dark?'dark':'light',u,await p.evaluate(()=>document.documentElement.className),'inc',r.inc.join(','));for(const v of r.v){console.log(' ',v.id,v.imp,v.tags.join(),v.n.length);v.n.slice(0,6).forEach(n=>console.log('     ',n[0].slice(0,90),'|',n[1],'|',n[2]))}}
+await b.close()})()
